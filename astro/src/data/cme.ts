@@ -6,7 +6,7 @@
 
 /**
  * Google Apps Script web-app URL that stores registrations in a Google Sheet.
- * Setup steps are in docs/cme-registration/Code.gs.
+ * Setup steps are in the local-only docs/cme-registration/Code.gs (Google Apps Script).
  * While this is empty, the form falls back to a pre-filled WhatsApp message to the CME number.
  */
 export const REGISTRATION_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxhdlAXLhIIhpwjTwcaLAge5ioLXBW4G-pPGWkSwEcrmsFLzzj_VR0faDQYbuFiFjg/exec';

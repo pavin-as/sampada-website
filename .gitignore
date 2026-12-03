@@ -28,3 +28,12 @@ delete/
 
 # local archive of deprecated pages/images
 archive/
+
+# kept on the Mac only, not in GitHub
+social/
+.vscode/
+astro/CLAUDE.md
+astro/REDESIGN_PLAN.md
+astro/QUICK_START.md
+astro/docs/
+astro/public/wp-content/uploads/2026/11/samanvayam-register-qr.png
